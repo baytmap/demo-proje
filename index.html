@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekip Yapılacaklar Listesi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="kart">
+    <header>
+      <h1>Ekip Yapılacaklar Listesi</h1>
+      <p class="alt-baslik">Git &amp; GitHub eğitimi demo projesi</p>
+    </header>
+
+    <form id="gorev-formu">
+      <input id="gorev-girdisi" type="text" placeholder="Yeni görev yaz... (ör. Kahve makinesini temizle)" autocomplete="off" required>
+      <button type="submit">Ekle</button>
+    </form>
+
+    <ul id="gorev-listesi"></ul>
+
+    <footer>
+      <span id="sayac">0 görev</span>
+      <button id="temizle-butonu" class="ikincil" type="button">Tamamlananları temizle</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

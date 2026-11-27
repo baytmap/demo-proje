@@ -1,0 +1,16 @@
+# Git'in takip etmeyeceği dosyalar ("bavula koyma" listesi)
+
+# Şifre / gizli bilgi dosyaları
+.env
+*.key
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# İşletim sistemi çöpleri
+Thumbs.db
+.DS_Store
+
+# Log dosyaları
+*.log
